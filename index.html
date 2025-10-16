@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evo Solutions | Machine Learning & Data Science</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #1b002d, #0a0015);
+      color: #f5f5f5;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 70px 20px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .intro {
+      flex: 1 1 400px;
+      animation: fadeIn 1.2s ease-in;
+    }
+    .intro h1 {
+      font-size: 3rem;
+      background: linear-gradient(90deg, #c86bfa, #7a2cff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 700;
+    }
+    .intro p {
+      margin-top: 15px;
+      max-width: 550px;
+      opacity: 0.9;
+      font-size: 1.1rem;
+    }
+
+    .btns {
+      margin-top: 25px;
+    }
+    .btns a {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 25px;
+      font-weight: 600;
+      text-decoration: none;
+      margin-right: 10px;
+      transition: 0.3s ease;
+    }
+    .btns a.primary {
+      background: linear-gradient(90deg, #7b00ff, #d400ff);
+      color: #fff;
+    }
+    .btns a.primary:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 12px rgba(212, 0, 255, 0.6);
+    }
+    .btns a.secondary {
+      border: 1px solid #d1b3ff;
+      color: #d1b3ff;
+    }
+    .btns a.secondary:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    .logo {
+      flex: 1 1 280px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: fadeInUp 1.5s ease;
+    }
+    .logo img {
+      width: 320px;
+      border-radius: 18px;
+      box-shadow: 0 0 20px rgba(200,0,255,0.4);
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+      animation: fadeInUp 1s ease;
+    }
+    section h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #b97fff, #ff89f9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 15px;
+    }
+    section p.desc {
+      opacity: 0.85;
+      font-size: 1rem;
+      margin-bottom: 35px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 16px;
+      padding: 24px;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      background: rgba(255,255,255,0.08);
+    }
+    .card h3 { font-size: 1.25rem; font-weight: 600; }
+    .card p { opacity: 0.9; margin-top: 8px; font-size: 0.95rem; }
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #caaeff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .card a:hover { color: #e8c6ff; }
+
+    .hire-section {
+      background: linear-gradient(135deg, rgba(123,0,255,0.1), rgba(255,0,220,0.1));
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      text-align: center;
+      padding: 60px 25px;
+      margin-top: 60px;
+    }
+    .hire-section h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    .hire-section p {
+      max-width: 700px;
+      margin: 10px auto 25px;
+      opacity: 0.9;
+    }
+    .hire-section a {
+      display: inline-block;
+      background: linear-gradient(90deg, #ff00c8, #8700ff);
+      color: #fff;
+      padding: 14px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .hire-section a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(212, 0, 255, 0.6);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="intro">
+      <h1>Evo Solutions</h1>
+      <p>Machine Learning & Data Science Experts. We build intelligent systems that transform raw data into insights, automation, and smarter business outcomes.</p>
+      <div class="btns">
+        <a href="#hire" class="primary">Book Evo Solutions</a>
+        <a href="https://github.com/Evolution71" target="_blank" class="secondary">View GitHub</a>
+      </div>
+    </div>
+    <div class="logo">
+      <img src="PHOTO-2025-10-16-09-09-59.jpg" alt="Evo Solutions Logo">
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <p class="desc">A few of our data science and machine learning projects — real applications of AI and analytics in solving practical problems.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Movie Recommendation System</h3>
+        <p>An AI-powered recommender that suggests movies tailored to user tastes and preferences.</p>
+      </div>
+      <div class="card">
+        <h3>Car Price Prediction</h3>
+        <p>Regression model predicting car prices from key attributes like brand, mileage, and age.</p>
+        <a href="https://github.com/Evolution71/CAR-PRICE-PREDICTION" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Data Science Project Collection</h3>
+        <p>A showcase of analytical notebooks exploring ML algorithms, preprocessing, and insights extraction.</p>
+        <a href="https://github.com/Evolution71/DATA-SCIENCE-PROJECTS" target="_blank">View Collection</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="hire" class="hire-section">
+    <h2>Book Evo Solutions</h2>
+    <p>Ready to bring machine learning into your business? We take on projects, consulting, and collaborations that unlock the power of AI. Let’s turn your ideas into intelligent solutions.</p>
+    <a href="https://wa.me/2348144771015?text=Hello%20Evo%20Solutions!%20I%27d%20like%20to%20discuss%20a%20machine%20learning%20project." target="_blank">📞 Chat with Evo Solutions on WhatsApp</a>
+    <p style="margin-top: 20px; font-size: 0.95rem;">or email us at <a href="mailto:ezuma1festus@outlook.com" style="color:#e3baff;">ezuma1festus@outlook.com</a></p>
+  </section>
+
+  <footer>
+    <p>© <script>document.write(new Date().getFullYear())</script> Evo Solutions — Machine Learning & Data Science</p>
+  </footer>
+
+</body>
+</html>
